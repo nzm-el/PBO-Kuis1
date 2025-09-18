@@ -1,0 +1,22 @@
+public class Main {
+    public static void main(String[] args) {
+        Instruktur instruktur = new Instruktur("I1", "Budi", "budi@mail.com");
+        Peserta peserta = new Peserta("P1", "Andi", "andi@mail.com");
+
+        Kursus kursus = new Kursus("K1", "Pemrograman Java");
+
+        Konten video = new VideoKonten("V1", "Intro Java", 30);
+        Konten artikel = new ArtikelKonten("A1", "OOP Concept", 1200);
+        Konten kuis = new KuisKonten("Q1", "Quiz OOP", 10);
+
+        instruktur.buatKonten(video);
+        peserta.daftarKursus(kursus);
+
+        video.tampilkan();
+        artikel.tampilkan();
+        kuis.tampilkan();
+
+        Pembayaran pembayaran = new Pembayaran("B1", 500000, "Transfer Bank", "Pending");
+        pembayaran.prosesBayar();
+    }
+}
